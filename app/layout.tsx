@@ -1,14 +1,15 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
-import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { Header } from "@/components/Header";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const sans = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-sans", display: "swap" });
-const display = Outfit({ subsets: ["latin"], weight: ["600"], variable: "--font-display", display: "swap" });
+// The font files are kept here (Latin, from Google Fonts, SIL Open Font License), so a build never depends on Google Fonts answering.
+const sans = localFont({ src: "./fonts/plus-jakarta-sans-latin.woff2", weight: "500 800", variable: "--font-sans", display: "swap" });
+const display = localFont({ src: "./fonts/outfit-latin.woff2", weight: "600", variable: "--font-display", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
