@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-// The waitlist requests are passed on to the API by next.config.mjs, so the API sees this site's servers, not the visitor. To give each
+// The waitlist email links are passed on to the API by next.config.mjs, so the API sees this site's servers, not the visitor. To give each
 // visitor their own rate limit, we send the visitor's address, with a secret that proves the request came through this site.
 // WAITLIST_PROXY_SECRET is the same long random value as WEBSITE_PROXY_SECRET on the API. It stays on the server: no NEXT_PUBLIC_ prefix.
 export function middleware(request: NextRequest) {
@@ -20,5 +20,5 @@ export function middleware(request: NextRequest) {
 
 // Every address next.config.mjs sends to the API's waitlist.
 export const config = {
-  matcher: ["/api/waitlist", "/api/waitlist/token", "/waitlist/confirm/:token", "/waitlist/unsubscribe/:token"],
+  matcher: ["/waitlist/confirm/:token", "/waitlist/unsubscribe/:token"],
 };

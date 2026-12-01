@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/content/site";
 
-// Only pages worth finding. /get redirects to the waitlist until launch, and /waitlist always redirects home, so neither is listed then.
+// Only pages worth finding.
 export default function sitemap(): MetadataRoute.Sitemap {
   const legal = new Date(site.legalUpdated);
   const lastModified = Number.isNaN(legal.getTime()) ? undefined : legal;
@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/how-it-works", priority: 0.8, changeFrequency: "monthly" },
     { path: "/vibes", priority: 0.7, changeFrequency: "monthly" },
     { path: "/hosts", priority: 0.7, changeFrequency: "monthly" },
-    ...(site.waitlist ? [] : [{ path: "/get", priority: 0.9, changeFrequency: "monthly" as const }]),
+    { path: "/get", priority: 0.9, changeFrequency: "monthly" },
     { path: "/privacy", priority: 0.3, changeFrequency: "yearly", legal: true },
     { path: "/terms", priority: 0.3, changeFrequency: "yearly", legal: true },
     { path: "/delete-account", priority: 0.3, changeFrequency: "yearly", legal: true },

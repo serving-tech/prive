@@ -6,9 +6,7 @@ import { site } from "@/content/site";
 
 // Plain-text descriptions of the site for AI systems (llms.txt and llms-full.txt), built from the same content the pages use so they cannot drift.
 
-const status = () => site.waitlist
-  ? `${site.name} is launching soon on Android. There is a waitlist at ${site.url}/ : people who join get the launch date and the download link first.`
-  : `${site.name} is available for Android and free to use.${site.downloadUrl ? ` Download: ${site.downloadUrl}` : ""}`;
+const status = () => `${site.name} is available for Android and free to use. Download: ${site.downloadUrl}`;
 
 const facts = () => [
   `What it is: an event app for campus events, graduations, parties and themed nights.`,
@@ -22,7 +20,7 @@ const facts = () => [
 ];
 
 const pages = () => [
-  ["Home", `${site.url}/`, "What Privé is, and the waitlist (or the download once launched)."],
+  ["Home", `${site.url}/`, "What Privé is, and where to download it."],
   ["How it works", `${site.url}/how-it-works`, "The four steps from an invite to the door, with common questions answered."],
   ["Vibes", `${site.url}/vibes`, "How each event gets its own look: party, themed, graduation, cultural night, campus."],
   ["For hosts", `${site.url}/hosts`, "What hosts get: locations, guest limits, check-in, messages to guests, invite-only events."],

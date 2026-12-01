@@ -34,10 +34,7 @@ const organization = {
       email: site.supportEmail, parentOrganization: { "@type": "Organization", name: "Vixe Africa" },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, description: site.description, inLanguage: "en", publisher: { "@id": `${site.url}/#organization` } },
-    // The app itself is only described once there is somewhere to download it.
-    ...(!site.waitlist && site.downloadUrl
-      ? [{ "@type": "MobileApplication", name: site.name, operatingSystem: "ANDROID", applicationCategory: "LifestyleApplication", description: site.description, downloadUrl: site.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, publisher: { "@id": `${site.url}/#organization` } }]
-      : []),
+    { "@type": "MobileApplication", name: site.name, operatingSystem: "ANDROID", applicationCategory: "LifestyleApplication", description: site.description, downloadUrl: site.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, publisher: { "@id": `${site.url}/#organization` } },
   ],
 };
 

@@ -14,8 +14,8 @@ export default async function Unsubscribed({ searchParams }: { searchParams: Pro
     );
   }
   return (
-    <StatusPage code="✓" tag="Waitlist" title="You are off the list" tone="blue" actions={<Link href="/waitlist" className="btn btn--white">Changed your mind? Join again</Link>}>
-      We will not email you about the launch any more. If this was a mistake, you can join again whenever you like.
+    <StatusPage code="✓" tag="Waitlist" title="You are off the list" tone="blue" actions={<Link href="/" className="btn btn--white">Back to home</Link>}>
+      We will not email you about the launch any more.
     </StatusPage>
   );
 }

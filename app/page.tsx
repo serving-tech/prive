@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DownloadButton } from "@/components/DownloadButton";
 import { HeroCard } from "@/components/HeroCard";
-import { WaitlistHero } from "@/components/WaitlistHero";
-import { site } from "@/content/site";
 import { GetSection, HostsSection, HowSection, VibesSection } from "@/components/Sections";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -11,8 +9,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" } };
 export default function Home() {
   return (
     <>
-      {/* Until the app can be downloaded, the first screen is the waitlist form. The rest of the page stays as it was. */}
-      {site.waitlist ? <WaitlistHero /> : <section className="container hero">
+      <section className="container hero">
         <div className="hero__copy">
           <span className="pill">Events for campus, graduations and nights out</span>
           <h1 className="h1 mt-2">Find the party.<br />Host the night.</h1>
@@ -24,7 +21,7 @@ export default function Home() {
           <p className="fineprint mt-2">Free to use. Sign in with Google or email. Android first.</p>
         </div>
         <HeroCard />
-      </section>}
+      </section>
       <VibesSection />
       <HowSection />
       <HostsSection />
