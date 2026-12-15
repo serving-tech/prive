@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Waitlist", robots: { index: false } 
 // The confirmation email's button ends here (the backend redirects). ?problem=1 means the link was not recognised.
 export default async function Confirmed({ searchParams }: { searchParams: Promise<{ problem?: string }> }) {
   const { problem } = await searchParams;
-  const actions = <><DownloadButton /><Link href="/" className="btn btn--white">Back to home</Link></>;
+  const actions = <><DownloadButton where="waitlist_confirmed" /><Link href="/" className="btn btn--white">Back to home</Link></>;
   if (problem) {
     return (
       <StatusPage code="?" tag="Waitlist" title="That link did not work" tone="ink" actions={actions}>

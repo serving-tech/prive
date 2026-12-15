@@ -59,7 +59,7 @@ export function HostsSection() {
           <p className="eyebrow">For hosts</p>
           <h2 className="h2 mt-1">Host as yourself, or as a club</h2>
           <p className="lead mt-2">Anyone can put on an event. Run a club, venue or events business? Set up a page people can follow, and every event you post reaches them.</p>
-          <div className="mt-4 btn-row"><DownloadButton>Start hosting</DownloadButton></div>
+          <div className="mt-4 btn-row"><DownloadButton where="hosts_section">Start hosting</DownloadButton></div>
         </div>
         <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))" }}>
           {hostFeatures.map((f) => (
@@ -88,7 +88,7 @@ export function GetSection() {
           <h2 className="h2 mt-2" style={{ fontSize: "clamp(28px, 4.4vw, 40px)" }}>Your next night is in the app</h2>
           <p className="mt-2" style={{ fontSize: 17 }}>Free on Android. Sign in with Google or email and you are in.</p>
           <div className="mt-4 btn-row" style={{ justifyContent: "center" }}>
-            <DownloadButton className="btn btn--white">Download for Android</DownloadButton>
+            <DownloadButton className="btn btn--white" where="get_section">Download for Android</DownloadButton>
           </div>
           <p className="mt-3" style={{ fontSize: 13 }}>iPhone is not available yet. Questions? <a href={`mailto:${site.supportEmail}`} style={{ textDecoration: "underline" }}>{site.supportEmail}</a></p>
         </div>
