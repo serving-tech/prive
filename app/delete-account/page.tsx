@@ -40,13 +40,14 @@ export default function DeleteAccount() {
           <h2>What is deleted</h2>
           <p>
             Your profile (name, email and photo), the events you host, your RSVPs, the photos you took or that were added to your events, your
-            organizer pages, your notification settings and your device tokens. The stored picture files for these are deleted from our storage too.
+            organizer pages, your club memberships, your notification settings and your device tokens. The stored picture files for these are deleted from our storage too.
           </p>
         </div>
         <div className="legal__row">
           <h2>What stays</h2>
           <p>
-            Nothing tied to you stays in the app. Reports other people made about content may be kept for a short time so we can finish
+            Records of payments, tickets, refunds and payouts are kept for our accounts, door lists and disputes: the amount, date, M-Pesa
+            number, transaction code and the name on a ticket, no longer linked to your account. Reports other people made about content may be kept for a short time so we can finish
             reviewing them. Google keeps its own record of which apps you allowed. You can remove Privé there at myaccount.google.com/permissions.
           </p>
         </div>
