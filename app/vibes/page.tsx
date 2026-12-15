@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumb, pageMeta } from "@/content/seo";
 import { VibeFan } from "@/components/HeroArt";
 import { PageIntro } from "@/components/PageIntro";
 import { GetSection, VibesSection } from "@/components/Sections";
 
-export const metadata: Metadata = { alternates: { canonical: "/vibes" }, title: "Vibes", description: "Every Privé event gets its own look: party, themed, graduation, cultural night or campus." };
+export const metadata: Metadata = pageMeta("/vibes", "Event vibes: party, themed, graduation, campus", "Every Privé event gets its own look: party, themed night, graduation, cultural night or campus event. See the vibes and pick yours.");
 
 const changes = [
   { t: "The card", d: "Events show up in feeds with the ground, accent and shapes of their vibe, so people can tell a graduation from a costume night at a glance." },
@@ -14,6 +16,7 @@ const changes = [
 export default function Vibes() {
   return (
     <>
+      <JsonLd data={breadcrumb("Vibes", "/vibes")} />
       <PageIntro tag="Vibes" title="Every event gets its own look" tone="violet" art={<VibeFan />}>
         Pick the vibe that fits the night. Card, page and countdown follow, so guests know what they are walking into before they read a word.
       </PageIntro>

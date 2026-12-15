@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumb, pageMeta } from "@/content/seo";
 import { GetSection } from "@/components/Sections";
 import { StepsTrail } from "@/components/HeroArt";
 import { PageIntro } from "@/components/PageIntro";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = { title: "Get the app", description: "Privé is free on Android. Sign in with Google or an email address and you are in." };
+export const metadata: Metadata = pageMeta("/get", "Get Privé on Android: events, clubs and tickets", "Privé is free on Android. Sign in with Google or an email address, find your crew and your next event, and buy tickets with M-Pesa.");
 
 export default function Get() {
   return (
     <>
+      <JsonLd data={breadcrumb("Get the app", "/get")} />
       <PageIntro tag="Get the app" title="Your next night is in the app" tone="red" art={<StepsTrail />}>Privé is free on Android. Sign in with Google or an email address and you are in.</PageIntro>
       <section className="container">
         <div className="grid">

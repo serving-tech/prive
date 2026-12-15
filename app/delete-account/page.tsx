@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   alternates: { canonical: "/delete-account" },
   title: "Delete your account",
-  description: "How to delete your Privé account and what is removed.",
+  description: "How to delete your Privé account from the app or by email, what is removed straight away and what is kept, and for how long.",
 };
 
 const steps = [

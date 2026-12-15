@@ -9,9 +9,9 @@ import { site } from "@/content/site";
 const status = () => `${site.name} is available for Android and free to use. Download: ${site.downloadUrl}`;
 
 const facts = () => [
-  `What it is: an event app for campus events, graduations, parties and themed nights.`,
+  `What it is: an event app for Kenya: campus events, school clubs, graduations, parties and themed nights, with tickets paid by M-Pesa.`,
   `Made by: Vixe Africa. ${site.name} is a product of Vixe Africa.`,
-  `Price: free. RSVPs are free and hosting is free.`,
+  `Price: the app, RSVPs and free events are free. Paid tickets and paid club memberships cost what the host sets, paid by M-Pesa; Privé keeps a small fee from the host's share.`,
   `Platform: Android first. iPhone is not available yet.`,
   `Sign in: with Google, or with an email address confirmed by a 6-digit code.`,
   `Status: ${status()}`,

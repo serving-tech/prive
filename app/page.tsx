@@ -11,14 +11,14 @@ export default function Home() {
     <>
       <section className="container hero">
         <div className="hero__copy">
-          <span className="pill">Events for campus, graduations and nights out</span>
-          <h1 className="h1 mt-2">Find the party.<br />Host the night.</h1>
-          <p className="lead mt-3" style={{ maxWidth: 520 }}>Privé is where events live. Every one gets its own look, a countdown, an RSVP in one tap and a map that opens straight to the door.</p>
+          <span className="pill">Events, clubs and tickets in Kenya</span>
+          <h1 className="h1 mt-2">Find your crew.<br />Host your own.</h1>
+          <p className="lead mt-3" style={{ maxWidth: 520 }}>Privé is where campus events, clubs and nights out live. Every one gets its own look, a countdown, an RSVP or an M-Pesa ticket in one tap and a map that opens straight to the door.</p>
           <div className="btn-row mt-4">
             <DownloadButton />
             <Link href="/how-it-works" className="btn btn--white">See how it works</Link>
           </div>
-          <p className="fineprint mt-2">Free to use. Sign in with Google or email. Android first.</p>
+          <p className="fineprint mt-2">Free to use. Pay only if you buy a ticket or join a paid club. Android first.</p>
         </div>
         <HeroCard />
       </section>

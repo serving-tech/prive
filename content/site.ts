@@ -6,9 +6,9 @@ export const site = {
   supportEmail: "prive@vixe.africa",
   downloadUrl: "https://play.google.com/store/apps/details?id=app.prive.mobile",
   legalUpdated: "15 December 2026",
-  tagline: "Find the party. Host the night.",
+  tagline: "Find your crew. Host your own.",
   description:
-    "Privé is where campus events, graduations, parties and themed nights live. RSVP in a tap, get the location, never miss the countdown.",
+    "Privé is the events app for Kenya: campus events, school clubs, graduations and parties. RSVP in a tap, pay for tickets with M-Pesa, never miss the countdown.",
 };
 
 export const nav = [

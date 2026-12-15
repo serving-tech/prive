@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumb, pageMeta } from "@/content/seo";
 import { HostBoard } from "@/components/HeroArt";
 import { PageIntro } from "@/components/PageIntro";
 import { GetSection, HostsSection } from "@/components/Sections";
 
-export const metadata: Metadata = { alternates: { canonical: "/hosts" }, title: "For hosts", description: "Host events as yourself or as a club: vibes, locations, guest limits and check-in." };
+export const metadata: Metadata = pageMeta("/hosts", "Host events and sell tickets in Kenya", "Host events as yourself or as a club in Kenya: set the vibe and place, limit guests, sell tickets with M-Pesa and check people in at the door.");
 
 const features = [
   { t: "Pick a vibe", d: "Choose how the card and page look. Add a countdown, a line-up, a dress code or a playlist." },
@@ -17,6 +19,7 @@ const features = [
 export default function Hosts() {
   return (
     <>
+      <JsonLd data={breadcrumb("For hosts", "/hosts")} />
       <PageIntro tag="For hosts" title="Put on a night in minutes" tone="green" art={<HostBoard />}>A vibe, a place, a guest list and a way to say what is happening. Here is what you get.</PageIntro>
       <HostsSection />
       <section className="section">

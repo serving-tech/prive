@@ -20,10 +20,10 @@ export const metadata: Metadata = {
   creator: "Vixe Africa",
   publisher: "Vixe Africa",
   category: "events",
-  keywords: ["events app", "campus events", "graduation party", "RSVP", "host an event", "event countdown", "Android app"],
+  keywords: ["events app Kenya", "campus events Kenya", "school clubs", "club membership", "event tickets M-Pesa", "buy event tickets Kenya", "graduation party", "RSVP", "host an event", "Nairobi events", "Android app"],
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   alternates: { types: { "text/plain": [{ url: "/llms.txt", title: "Site summary for AI systems" }] } },
-  openGraph: { title: `${site.name}: ${site.tagline}`, description: site.description, siteName: site.name, type: "website", url: site.url, locale: "en" },
+  openGraph: { title: `${site.name}: ${site.tagline}`, description: site.description, siteName: site.name, type: "website", url: site.url, locale: "en_KE" },
   twitter: { card: "summary_large_image", title: `${site.name}: ${site.tagline}`, description: site.description },
 };
 
@@ -31,7 +31,7 @@ const organization = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url, logo: `${site.url}/icon.png`, description: site.description,
+      "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url, logo: `${site.url}/icon.png`, description: site.description, areaServed: { "@type": "Country", name: "Kenya" },
       email: site.supportEmail, parentOrganization: { "@type": "Organization", name: "Vixe Africa" },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, description: site.description, inLanguage: "en", publisher: { "@id": `${site.url}/#organization` } },

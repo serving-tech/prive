@@ -7,6 +7,15 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   skipTrailingSlashRedirect: true,   // /e/<code>/ is proxied as written instead of being redirected
+  async headers() {
+    // Trust signals and basic protection on every page: no MIME sniffing, no framing by other sites, no referrer leaks beyond the origin.
+    return [{ source: "/:path*", headers: [
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "X-Frame-Options", value: "SAMEORIGIN" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+    ] }];
+  },
   async redirects() {
     // The old waitlist address, still in some links.
     return [{ source: "/waitlist", destination: "/get", permanent: false }];
